@@ -1,0 +1,47 @@
+// ================================================================
+//  CONFIG — constantes globales del juego
+//  Para cambiar cualquier valor de balance, solo tocar este archivo.
+// ================================================================
+export const CONFIG = {
+  SAVE_KEY: 'inazumaSave_pro_v1',
+  MAX_TEAM_SLOTS: 4,
+  INTERACTION_RADIUS: 70,
+  PLAYER_BODY_WIDTH: 24,
+  PLAYER_BODY_HEIGHT: 30,
+  PLAYER_BODY_OFFSET_X: 12,
+  PLAYER_BODY_OFFSET_Y: 34,
+  MATCH_DURATION_SEC: 30,
+  MATCH_LOW_TIME_THRESHOLD: 10,
+  FOUNTAIN_COST: 5,
+  DEFAULT_RESISTANCE: 70,
+  OVERWORLD_SPEED_BASE: 250,
+  OVERWORLD_SPEED_BOOTS: 350,
+  MATCH_SPEED_BASE: 300,
+  MATCH_SPEED_BOOTS: 380,
+  PE_DRAIN_MATCH: 6.0,
+  PE_RECOVER_STAND: 3.0,
+  DEFEAT_PT_PENALTY: 10,
+  VICTORY_INADOLARES_BASE: 4,
+  VICTORY_INADOLARES_PER_TEAMMATE: 1,
+  DIALOGUE_TYPE_SPEED_MS: 15,
+
+  // ── Partido ──────────────────────────────────────────────────
+  MATCH_FIELD_W: 800,
+  MATCH_FIELD_H: 800,
+  GK_HOME_Y_PLAYER: 745,
+  GK_HOME_Y_ENEMY: 55,
+  GK_HOME_MIN_X: 310,
+  GK_HOME_MAX_X: 490,
+  GK_SPEED: 110,
+  GK_ZONE_HEIGHT: 130,
+  GK_AUTO_PASS_PLAYER_MS: 2200,
+  GK_AUTO_PASS_ENEMY_MS: 1200,
+  SHOOT_ZONE_Y: 250,
+  ENEMY_SHOOT_ZONE_Y: 550,
+  DUEL_STUN_MS: 2500,
+  BALL_OFFSET_X: 14,
+  BALL_OFFSET_Y: 20,
+  LOOSE_BALL_PICKUP_RADIUS: 30,
+  LOOSE_BALL_FRICTION_POW: 0.35,
+  LOOSE_BALL_GK_CATCH_RATE: 0.55,
+};
